@@ -46,7 +46,10 @@ In this report you should prepare a brief summary of your project. Your report s
         * Catherine Dennis:
             * [TODO]
         * Alex King:
-            * [TODO]
+            * Took CPT_S 437 (Machine Learning) and have many personal projects in ML as well
+            * Experience working with extremely large datasets, and developing projections and values based on the data
+            * Familiar with many data processing algorithms and ideas
+            * Took CPT_S 315,437,350, 475 for data processing and algorithm details
         * Andrew Lemly:
             * [TODO]
         * Sean McCord:
