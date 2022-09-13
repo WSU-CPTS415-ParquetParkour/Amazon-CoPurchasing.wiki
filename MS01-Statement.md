@@ -44,7 +44,11 @@ In this report you should prepare a brief summary of your project. Your report s
         * Catherine Dennis, Alex King, Andrew Lemly, Sean McCord, and Jarret Russell.
     2. What knowledge and skills do the team have from previous courses, projects or internships?
         * Catherine Dennis:
-            * [TODO]
+            * Currently working on an internship creating data visualizations using tableau for the Carson College of Business.
+            * Data Analytics major with a Business minor, and have completed the following courses:
+                * DATA: 115
+                * CPT_S: 215, 315, 451
+                * STAT: 360, 419, 437
         * Alex King:
             * Took CPT_S 437 (Machine Learning) and have many personal projects in ML as well
             * Experience working with extremely large datasets, and developing projections and values based on the data
