@@ -50,7 +50,8 @@ In this report you should prepare a brief summary of your project. Your report s
         * Andrew Lemly:
             * [TODO]
         * Sean McCord:
-            * [TODO]
+            * Currently working for WSU's EIT Dept as a intern using MSSQL and asp.net core
+            * python from CPT_S 317, 350, and 437
         * Jarret Russell:
             * Currently working in software publishing as a Sr. QA Analyst with 15 years experience in the field.
             * Certified Scrum Master, has worked in various Agile implementations with colocated and globally distributed teams.
