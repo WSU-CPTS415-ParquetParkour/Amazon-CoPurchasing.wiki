@@ -35,9 +35,7 @@ In this report you should prepare a brief summary of your project. Your report s
             * Processing and structuring data for efficient & consistent querying.
     4. Specify the goal you want to achieve (a new problem, improvement for algorithms, and/or a thorough experimental evaluation of existing algorithms).
         * Goal:
-            * Identification of purchasing patterns/behaviors, including product association strength.
-            * Entity cluster analysis examining for certain products which are central hubs of connectivity.
-                * Cross-examination of clustering via KNN, k-means, hierarchical clustering, and quadratic discriminant analysis
+            * Implementation of a co-purchasing data analytics engine which supports the functional criteria in section 1.1 above.
 
 2. Team:
     1. Who are the team members?
