@@ -84,6 +84,7 @@ In this report you should prepare a brief summary of your project. Your report s
             * Secondary: Andrew
         * Development: Contributes to code base, adhering to standards set by Tech Managers to construct solutions meeting the specifications of the Designers and Product Owners.
             * All team members will be participating in this role.
+        * Derived from the [[Roles|Project Roles]] article, which will be treated as a living document where this page is intended to be a snapshot.
 
 3. Dataset and Tools:
     1. Give the link and description of the dataset.
