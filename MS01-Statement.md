@@ -53,7 +53,7 @@ In this report you should prepare a brief summary of your project. Your report s
             * Familiar with many data processing algorithms and ideas
             * Took CPT_S 315,437,350, 475 for data processing and algorithm details
         * Andrew Lemly:
-            * [TODO]
+            * Senior in the Data Analytics program at the Pullman campus
         * Sean McCord:
             * Currently working for WSU's EIT Dept as a intern using MSSQL and asp.net core
             * python from CPT_S 317, 350, and 437
@@ -67,16 +67,23 @@ In this report you should prepare a brief summary of your project. Your report s
                 * CPT_S: 215, 315, 451
                 * STAT: 360, 435, 437
     3. What will be each team member’s roles and responsibilities in the current project?
-        * Catherine Dennis:
-            * [TODO]
-        * Alex King:
-            * [TODO]
-        * Andrew Lemly:
-            * [TODO]
-        * Sean McCord:
-            * [TODO]
-        * Jarret Russell:
-            * [TODO]
+        * Product Owners: Handle interfacing with stakeholders and project submissions.
+            * Primary: Jarret
+            * Secondary: Catherine
+        * Producers: Handle coordination, planning, task distribution and solving impediments.
+            * Primary: Jarret
+            * Secondary: Andrew
+        * Tech Managers: Defines/Ensures coding conventions, assesses tools, manages tech stack.
+            * Primary: Alex
+            * Secondary: Sean
+        * Designers: Works with Product Owner to define visuals and experience; works with Tech Manager to ensure consistency in user experience.
+            * Primary: Catherine
+            * Secondary: Alex
+        * Testers: Examines the product and methods to ensure everything is working according to the specification defined by the Product Owner.
+            * Primary: Sean
+            * Secondary: Andrew
+        * Development: Contributes to code base, adhering to standards set by Tech Managers to construct solutions meeting the specifications of the Designers and Product Owners.
+            * All team members will be participating in this role.
 
 3. Dataset and Tools:
     1. Give the link and description of the dataset.
