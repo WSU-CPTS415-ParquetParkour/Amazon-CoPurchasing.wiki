@@ -9,5 +9,6 @@
 | ./lib     | Custom library or helper files    |
 | ./ui      | UI code and assets                |
 
-## Assumptions
-* Currently structured around a client-side UI, some adjustments may be needed if we decide to go with a web-based UI instead.
+* The following assumptions were made to help construct the above proposal.
+  * Currently structured around a client-side UI, some adjustments may be needed if we decide to go with a web-based UI instead.
+  * To keep the overall repo size down, the raw data file(s) from SNAP will be excluded in the ./data directory.
