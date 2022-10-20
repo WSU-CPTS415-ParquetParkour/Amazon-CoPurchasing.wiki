@@ -1,4 +1,6 @@
-# [Proposal] File Directory Structure
+# File Directory Structure
+
+Approved: 2022-10-19
 
 | Path      | Use/Contains                      |
 |:----------|:----------------------------------|
