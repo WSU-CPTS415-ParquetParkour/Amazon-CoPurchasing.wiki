@@ -29,7 +29,13 @@ In this report you should focus on the datasets description, dataset preparation
     * In data processing, you may need to develop a parser to transform the raw data into the format/tools you are using. Briefly describe the functions of the parser you have implemented so far.
         * (Task #5)
     * You should have successfully loaded the data into the database management software of your choice. What’s the estimated loading time, if you have the result?
-        * (Task #6)
+        * Total loading time: 16:19:20.586
+        * Breakdown:
+            | Action        | Duration      |
+            |:--------------|:--------------|
+            | Parse         | 00:02:08.388  |
+            | Create Nodes  | 03:32:28.802  |
+            | Create Edges  | 12:44:43.397  |
 
 3. Data structure and auxiliary structure.
     * What data structure have you developed of your own to represent the data, if any? For example, if you are using graphs, put up pseudo code that represent the data. If you are using a collection to represent the data, provide pseudo code on collection definition. Do you use any types of indexes? If so, briefly describe the indexes you developed for fast access the data.
