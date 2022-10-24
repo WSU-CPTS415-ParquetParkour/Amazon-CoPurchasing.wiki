@@ -20,25 +20,25 @@ The simplicity and scalability of an ER diagram allows us to use a large Amazon 
 2. Dataset Statistics: (Task #4)
     * How large is the dataset you will be dealing with? Report the following statistics for your datasets:
         * How many nodes and edges?
-          the product-node system has 548,552 nodes and 1,788,725 edges.
-          the review-node system 7,781,990 nodes and edges (since every review goes to a single product).
-          the category-node system has 2,509,699 nodes.  
+          *the product-node system has 548,552 nodes and 1,788,725 edges.
+          *the review-node system 7,781,990 nodes and edges (since every review goes to a single product).
+          *the category-node system has 2,509,699 nodes.  
         * How many attributes are there for the nodes/edges?
-          the product-node system has 6 attributes on the nodes and 2 attributes that connect the edges.
-          the review-node system 5 attributes on the nodes and connected by 1 attribute on the edges.
-          the category-node system will have a single attribute on the nodes and a single attribute to connect on the edges.
+          *the product-node system has 6 attributes on the nodes and 2 attributes that connect the edges.
+          *the review-node system 5 attributes on the nodes and connected by 1 attribute on the edges.
+          *the category-node system will have a single attribute on the nodes and a single attribute to connect on the edges.
         * Is it labelled?
-          yes
+          *yes
         * Is it directed?
-          yes
+          *yes
         * What’s the average degree of the nodes?
-          the average degree for the products-system would be 3.
-          the average degree on the review-system would be 14.
-          the average degree on the category-system would be around 5-7.
+          *the average degree for the products-system would be 3.
+          *the average degree on the review-system would be 14.
+          *the average degree on the category-system would be around 5-7.
         * What’s the density of the graph/network data?
-          the density of the graph is about .000012.
+          *the density of the graph is about .000012.
         * What’s the physical storage size (in KB/MB/GB)?
-          213mb on local Neo4j database
+          *213mb on local Neo4j database
     Note: You would need to present and demonstrate a ‘Big Data’ solution. This means that you should be choosing distributed database / datastore that are readily (freely) available. For this reason, I recommend against choosing a Relational database.
     * In data processing, you may need to develop a parser to transform the raw data into the format/tools you are using. Briefly describe the functions of the parser you have implemented so far. (Task #5)
         | Function                                  | Description                                                                                       |
