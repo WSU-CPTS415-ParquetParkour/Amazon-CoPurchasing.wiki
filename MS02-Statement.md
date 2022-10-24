@@ -16,7 +16,7 @@ In this report you should focus on the datasets description, dataset preparation
     * What database will you be using to store the data? (Task #2)
         * We will be using neo4j Community Edition for data storage and querying.
 
-2. Dataset Statistics: (Task #5)
+2. Dataset Statistics: (Task #4)
     * How large is the dataset you will be dealing with? Report the following statistics for your datasets:
         * How many nodes and edges?
         * How many attributes are there for the nodes/edges?
