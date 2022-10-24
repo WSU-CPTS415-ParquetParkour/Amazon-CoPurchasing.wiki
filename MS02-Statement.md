@@ -12,7 +12,8 @@ In this report you should focus on the datasets description, dataset preparation
 
 1. Data Model and Database tools:
     * Describe the data model you will be use to represent the dataset?  Justify why the data model is an appropriate one for the dataset. (Task #3)
-        * 
+        * We chose to represent our data using an entity relationship model because it is user friendly, easy to read, can be readily converted to a relational database, and conceptually describes the relation between each entity and attribute.
+The simplicity and scalability of an ER diagram allows us to use a large Amazon dataset to provide a visual starting point for our database/UI design.
     * What database will you be using to store the data? (Task #2)
         * We will be using neo4j Community Edition for data storage and querying.
 
