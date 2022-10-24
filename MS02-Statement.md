@@ -39,6 +39,7 @@ The simplicity and scalability of an ER diagram allows us to use a large Amazon 
           * the density of the graph is about .000012.
         * What’s the physical storage size (in KB/MB/GB)?
           * 213mb on local Neo4j database
+
     Note: You would need to present and demonstrate a ‘Big Data’ solution. This means that you should be choosing distributed database / datastore that are readily (freely) available. For this reason, I recommend against choosing a Relational database.
     * In data processing, you may need to develop a parser to transform the raw data into the format/tools you are using. Briefly describe the functions of the parser you have implemented so far. (Task #5)
         | Function                                  | Description                                                                                       |
