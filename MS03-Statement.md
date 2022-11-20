@@ -35,7 +35,8 @@ In this report you should focus on the formal description of the sequential or p
     * Algorithm description (specify what are baseline algorithms, and what are your algorithms you will test; give references for each of the baseline algorithm if applicable)
         * [TODO] Catherine: collaborative filtering
     * Setting: CPU and memory information of your machine. If you are using platforms e.g., Hadoop, Spark, give description of the platform.
-        * [TODO] All: provide machine details
+        * [TODO] All: 
+          Alex: 11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz   2.80 GHz, 16 GB Memory
     * Plan: in sections, you specify (1) the algorithms you want to compare, (2) the performance metric (runtime, data shipment, accuracy, etc), (3) the factor that you are testing that may have impact of the result (size of datasets, size of query, etc). You should give a statement on what would be the expected result in each subsection you may expect and why.
         1. [TODO] algorithms: collaborative filtering (expected result: subset of recommended items) + 
         2. [TODO] performance metric: execution time, classification error(?) (expected result: ~80% match rate)
