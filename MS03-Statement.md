@@ -25,7 +25,18 @@ In this report you should focus on the formal description of the sequential or p
             3. Goal: The algorithm will identify common co-purchasing patterns, the customers with those patterns, and the most significant pattern.
 
     2. Give a pseudo-code and corresponding description of your sequential or parallel algorithms. If your project targets at multiple problem, give the pseudo-code algorithms for each of the problem. [Task 18](https://github.com/WSU-CPTS415-ParquetParkour/Amazon-CoPurchasing/issues/18)
-        * [TODO] Catherine: collaborative filtering
+        * <html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+from sklearn.neighbors import NearestNeighborsknn = NearestNeighbors(metric='cosine', algorithm='brute')knn.fit(df.values)distances, indices = knn.kneighbors(df.values, n_neighbors=3) | The NearestNeighbors() in the sklearn.neighbors library can be used to calculate the distance between movies using the cosine similarity and find the nearest neighbors for each movie.
+-- | --
+def recommend_products(user, num_recommended_products):   print('The list of the products {} Has purchased \n'.format(user))   for m in df[df[user] > 0][user].index.tolist():    print(m)    print('\n')   recommended_products = []   for m in df[df[user] == 0].index.tolist():     index_df = df.index.tolist().index(m)    predicted_rating = df1.iloc[index_df, df1.columns.tolist().index(user)]    recommended_products.append((m, predicted_rating)) | The following code is the function to show the recommended movies for a selected user using the updated dataset.
+sorted_rm = sorted(recommended_products, key=lambda x:x[1], reverse=True)    print('The list of the Recommended Products \n')  rank = 1  for recommended_products in sorted_rm[:num_recommended_products]:        print('{}: {} - predicted rating:{}'.format(rank, recommended_product[0], recommended_product[1]))    rank = rank + 1 | This portion of the code creates the print statement that gives the format for how the user views their recommended products.
+recommend_movies('user_4', 5) | This call will give 5 recommended products for user_ID
+
+</html>
         * Bidirectional search
         * ![](https://github.com/WSU-CPTS415-ParquetParkour/Amazon-CoPurchasing/blob/seandev/bidirectkey.png?raw=true)
         * ![](https://github.com/WSU-CPTS415-ParquetParkour/Amazon-CoPurchasing/blob/seandev/bidirct.png?raw=true)
