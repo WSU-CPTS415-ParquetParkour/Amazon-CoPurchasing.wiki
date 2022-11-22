@@ -150,7 +150,6 @@ In this report you should focus on the formal description of the sequential or p
         * Backward Expanding search: Keyword searching and browsing in databases using BANKS[1].
 
     3. Setting: CPU and memory information of your machine. If you are using platforms e.g., Hadoop, Spark, give description of the platform.
-        * All: provided machine details
         * Catherine Dennis:
             * Development:
                 * CPU: 1.6 GHz Dual-Core Intel Core i5
@@ -183,7 +182,6 @@ In this report you should focus on the formal description of the sequential or p
             * Factors:
                 * The size of the query: Query size is closely coupled with considerations for the subset of data being examined - the more specific the query is, the smaller the dataset and confidence in the suitability of recommendations, with the converse holding true as well.
                 * The size of the data: While larger datasets are expected to give greater confidence in the association of products to users, this will also increase processing time for generating and testing models.
-               
                 * Our technique falls under heuristic optimization where we have no guarantee that an optimal solution is found. Since we are recommending other products, we cannot assume every recommendation will suit a user perfectly. However we can also predict user ratings to justify why the system recommended certain products as a way to fact check our recommendations.
 
         * Bidirectional Search
