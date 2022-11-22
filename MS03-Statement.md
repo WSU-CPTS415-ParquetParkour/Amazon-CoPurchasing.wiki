@@ -179,10 +179,12 @@ In this report you should focus on the formal description of the sequential or p
     4. Plan: in sections, you specify (1) the algorithms you want to compare, (2) the performance metric (runtime, data shipment, accuracy, etc), (3) the factor that you are testing that may have impact of the result (size of datasets, size of query, etc). You should give a statement on what would be the expected result in each subsection you may expect and why.
         * Collaborative Filtering
             * Expected Result: A query-defined-length set of recommeneded products for a given user.
-            * Performance: Since this is relying on a KNN algorithm at it's core, running the analysis live may present some latency concerns for large datasets with many products to rank/group.
+            * Performance: Since this is relying on a KNN algorithm at its core, running the analysis live may present some latency concerns for large datasets with many products to rank/group.
             * Factors:
-                * The size of the query: Query size is closely coupled with consierations for the subset of data being examined - the more specific the query is, the smaller the dataset and confidence in the suitability of recommendations, with the converse holding true as well.
+                * The size of the query: Query size is closely coupled with considerations for the subset of data being examined - the more specific the query is, the smaller the dataset and confidence in the suitability of recommendations, with the converse holding true as well.
                 * The size of the data: While larger datasets are expected to give greater confidence in the association of products to users, this will also increase processing time for generating and testing models.
+               
+                * Our technique falls under heuristic optimization where we have no guarantee that an optimal solution is found. Since we are recommending other products, we cannot assume every recommendation will suit a user perfectly. However we can also predict user ratings to justify why the system recommended certain products as a way to fact check our recommendations.
 
         * Bidirectional Search
             * Expected Result: a rooted directed tree containing at least one node.
@@ -208,7 +210,8 @@ In this report you should focus on the formal description of the sequential or p
     1. List each team member’s contribution in Milestone 3.
         * Catherine Dennis:
             * Collaborated on MS03 planning.
-            * Investigated applicable algorithims.
+            * Investigated applicable algorithms.
+            * Provided Pseudo code for collaborative filtering algorithm
             * Collaborated on final presentation/demonstration plan.
         * Alex King:
             * Collaborated on MS03 planning.
