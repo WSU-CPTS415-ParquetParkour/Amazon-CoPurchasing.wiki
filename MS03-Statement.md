@@ -44,7 +44,7 @@ In this report you should focus on the formal description of the sequential or p
             </td>
             <td>
             
-            The `NearestNeighbors()` in the sklearn.neighbors library can be used to calculate the distance between movies using the cosine similarity and find the nearest neighbors for each movie.
+            The `NearestNeighbors()` in the sklearn.neighbors library can be used to calculate the distance between products using the cosine similarity and find the nearest neighbors for each product.
             
             </td>
             </tr>
@@ -68,7 +68,7 @@ In this report you should focus on the formal description of the sequential or p
             </td>
             <td>
 
-            The following code is the function to show the recommended movies for a selected user using the updated dataset.
+            The following code is the function to show the recommended products for a selected user using the updated dataset.
 
             </td>
             </tr>
@@ -95,7 +95,7 @@ In this report you should focus on the formal description of the sequential or p
             <td>
             
             ```python
-            recommend_movies('user_4', 5)
+            recommend_products('user_ID', 5)
             ```
 
             </td>
