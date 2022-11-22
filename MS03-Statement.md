@@ -70,8 +70,8 @@ Goal: Our goal is to implement a recommender system so we can provide recommenda
         * [TODO] All: provide machine details
         * Catherine Dennis:
             * Development:
-                * CPU: 
-                * RAM: 
+                * CPU: 1.6 GHz Dual-Core Intel Core i5
+                * RAM: 8 GB 2133 MHz LPDDR3
         * Alex:
             * Development:
                 * CPU: 11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz
