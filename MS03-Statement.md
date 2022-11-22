@@ -78,8 +78,8 @@ Goal: Our goal is to implement a recommender system so we can provide recommenda
                 * RAM: 16GB
         * Andrew Lemly:
             * Development:
-                * CPU: 
-                * RAM: 
+                * CPU: Intel(R) Core(TM) i5-8265U CPU @ 1.60GHz   1.80 GHz
+                * RAM: 8.00 GB
         * Sean McCord:
             * Development:
                 * CPU: 
