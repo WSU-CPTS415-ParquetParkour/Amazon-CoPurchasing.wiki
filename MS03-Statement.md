@@ -84,7 +84,7 @@ recommend_movies('user_4', 5) | This call will give 5 recommended products for 
         * Backward Expanding search: Keyword searching and browsing in databases using BANKS[1].
 
     3. Setting: CPU and memory information of your machine. If you are using platforms e.g., Hadoop, Spark, give description of the platform.
-        * [TODO] All: provide machine details
+        * All: provided machine details
         * Catherine Dennis:
             * Development:
                 * CPU: 1.6 GHz Dual-Core Intel Core i5
