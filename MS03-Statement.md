@@ -116,6 +116,9 @@ recommend_movies('user_4', 5) | This call will give 5 recommended products for 
         3. [TODO] testing factor impacts: subset sizes, query complexity
 
         * Bidirectional search 
+
+          * Expected Result: a rooted directed tree containing at least one node.
+
           * Performance: we expect to have a execution time of a few seconds and have accuracy between 3 and 6 incorrect/missing nodes. I expected these 
             performance metrics to be similar to the stats given from the article Bidirectional Expansion For Keyword Search on Graph Databases.
 
@@ -126,6 +129,9 @@ recommend_movies('user_4', 5) | This call will give 5 recommended products for 
               different queries. 
          
         * Backward Expanding search 
+
+          * Expected Result: a rooted directed tree containing at least one node.
+
           * Performance: we expect to have a execution time of a few seconds and have accuracy between 8 and 12 incorrect/missing nodes. I expected these 
             performance metrics to be similar to the stats given from the article Keyword Searching and Browsing in Databases using BANKS.
 
