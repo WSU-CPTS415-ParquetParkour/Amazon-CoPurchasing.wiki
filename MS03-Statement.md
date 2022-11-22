@@ -33,11 +33,11 @@ sorted_rm = sorted(recommended_products, key=lambda x:x[1], reverse=True)   �
 recommend_movies('user_4', 5) | This call will give 5 recommended products for user_ID
 
 
-   * Bidirectional search to search for keyword in nodes starting at goal node and starting node
+   * Bidirectional search to search for keyword in nodes starting at goal node and starting node [1]
  * ![](https://github.com/WSU-CPTS415-ParquetParkour/Amazon-CoPurchasing/blob/seandev/bidirectkey.png?raw=true)
  * ![](https://github.com/WSU-CPTS415-ParquetParkour/Amazon-CoPurchasing/blob/seandev/bidirct.png?raw=true)
 
- * Backward Expanding search
+ * Backward Expanding search [2]
  * ![](https://github.com/WSU-CPTS415-ParquetParkour/Amazon-CoPurchasing/blob/seandev/backward.png?raw=true)
 
    3. Discussion of the optimization techniques you are evaluating or have implemented. [Task 19](https://github.com/WSU-CPTS415-ParquetParkour/Amazon-CoPurchasing/issues/19)
