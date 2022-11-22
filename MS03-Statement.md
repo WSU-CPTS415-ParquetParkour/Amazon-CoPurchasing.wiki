@@ -27,6 +27,7 @@ In this report you should focus on the formal description of the sequential or p
     2. Give a pseudo-code and corresponding description of your sequential or parallel algorithms. If your project targets at multiple problem, give the pseudo-code algorithms for each of the problem. [Task 18](https://github.com/WSU-CPTS415-ParquetParkour/Amazon-CoPurchasing/issues/18)
         * [TODO] Catherine: collaborative filtering
         * Bidirectional search
+        * ![](https://github.com/WSU-CPTS415-ParquetParkour/Amazon-CoPurchasing/blob/seandev/bidirectkey.png?raw=true)
         * ![](https://github.com/WSU-CPTS415-ParquetParkour/Amazon-CoPurchasing/blob/seandev/bidirct.png?raw=true)
 
     3. Discussion of the optimization techniques you are evaluating or have implemented. [Task 19](https://github.com/WSU-CPTS415-ParquetParkour/Amazon-CoPurchasing/issues/19)
