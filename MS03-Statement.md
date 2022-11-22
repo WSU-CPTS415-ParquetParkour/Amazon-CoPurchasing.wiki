@@ -35,6 +35,7 @@ recommend_movies('user_4', 5) | This call will give 5 recommended products for 
 </html>
         * Bidirectional search
         * ![](https://github.com/WSU-CPTS415-ParquetParkour/Amazon-CoPurchasing/blob/seandev/bidirectkey.png?raw=true)
+
         * ![](https://github.com/WSU-CPTS415-ParquetParkour/Amazon-CoPurchasing/blob/seandev/bidirct.png?raw=true)
 
     3. Discussion of the optimization techniques you are evaluating or have implemented. [Task 19](https://github.com/WSU-CPTS415-ParquetParkour/Amazon-CoPurchasing/issues/19)
