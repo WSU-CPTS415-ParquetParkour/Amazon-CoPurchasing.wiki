@@ -25,10 +25,6 @@ In this report you should focus on the formal description of the sequential or p
             3. Goal: The algorithm will identify common co-purchasing patterns, the customers with those patterns, and the most significant pattern.
 
     2. Give a pseudo-code and corresponding description of your sequential or parallel algorithms. If your project targets at multiple problem, give the pseudo-code algorithms for each of the problem. [Task 18](https://github.com/WSU-CPTS415-ParquetParkour/Amazon-CoPurchasing/issues/18)
-        * <html xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:w="urn:schemas-microsoft-com:office:word"
-xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
-xmlns="http://www.w3.org/TR/REC-html40">
 
 from sklearn.neighbors import NearestNeighborsknn = NearestNeighbors(metric='cosine', algorithm='brute')knn.fit(df.values)distances, indices = knn.kneighbors(df.values, n_neighbors=3) | The NearestNeighbors() in the sklearn.neighbors library can be used to calculate the distance between movies using the cosine similarity and find the nearest neighbors for each movie.
 -- | --
