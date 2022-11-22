@@ -60,7 +60,11 @@ recommend_movies('user_4', 5) | This call will give 5 recommended products for 
             2. Category nodes are currently utilizing the entire path, and experiments are being run on breaking out each element of the path to its own node which will impact the final counts for the number of Category nodes and relations to them.
 
     2. Algorithm description (specify what are baseline algorithms, and what are your algorithms you will test; give references for each of the baseline algorithm if applicable)
-        * [TODO] Catherine: collaborative filtering
+        * collaborative filtering uses similarities between users and items simultaneously to provide recommendations. This allows for serendipitous recommendations; that is, collaborative filtering models can recommend an item to user B based on the interests of a similar user A.
+Input: User A purchase history
+Output: 5 recommendations for User B, based off the purchases of user A
+Goal: Our goal is to implement a recommender system so we can provide recommendations for amazon users. This will hopefully encourage users to buy more products and ultimately boost revenue for amazon.
+- Our technique falls under heuristic optimization where we have no guarantee that an optimal solution is found. Since we are recommending other products, we cannot assume every recommendation will suit a user perfectly.
 
     3. Setting: CPU and memory information of your machine. If you are using platforms e.g., Hadoop, Spark, give description of the platform.
         * [TODO] All: provide machine details
